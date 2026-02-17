@@ -1,0 +1,7 @@
+{
+  "name": "Terrat Audit Sentinelle",
+  "description": "Système d'exploitation d'audit aéronautique haute performance. Phase 1 : Sentinel de Conformité (Automated Watch & AI Impact Analysis). Optimisé pour EASA/FAA.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
